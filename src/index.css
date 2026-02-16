@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Umi Jelly Brand Colors */
+  --color-umi-ink: #0E1726;
+  --color-umi-coral: #FF6B6B;
+  --color-umi-coral-hover: #E85D5D;
+  --color-umi-seafoam: #55D6C2;
+  --color-umi-cloud: #EEF2F7;
+  --color-umi-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
