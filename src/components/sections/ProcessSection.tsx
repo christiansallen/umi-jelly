@@ -2,6 +2,7 @@ import { Search, PenTool, Rocket } from 'lucide-react'
 import { SectionWrapper } from '../layout/SectionWrapper'
 import { MotionReveal } from '../motion/MotionReveal'
 import { MotionStagger, MotionStaggerItem } from '../motion/MotionStagger'
+import { TiltCard } from '../motion/TiltCard'
 
 const steps = [
   {
@@ -29,12 +30,12 @@ const steps = [
 
 export function ProcessSection() {
   return (
-    <SectionWrapper bg="cloud" id="process">
+    <SectionWrapper bg="deep" id="process">
       <MotionReveal className="text-center mb-14">
-        <h2 className="text-3xl md:text-4xl font-bold text-umi-ink">
+        <h2 className="text-3xl md:text-4xl font-bold text-white">
           How We Work
         </h2>
-        <p className="mt-4 text-slate-600 max-w-xl mx-auto">
+        <p className="mt-4 text-slate-400 max-w-xl mx-auto">
           A straightforward process designed to minimize surprises and maximize
           working software.
         </p>
@@ -43,20 +44,20 @@ export function ProcessSection() {
       <MotionStagger className="grid md:grid-cols-3 gap-8">
         {steps.map((step) => (
           <MotionStaggerItem key={step.number}>
-            <div className="relative bg-white rounded-2xl p-8 border border-slate-100">
+            <TiltCard className="relative bg-white/5 rounded-2xl p-8 border border-white/10">
               <span className="text-5xl font-bold text-umi-coral/10 absolute top-6 right-8">
                 {step.number}
               </span>
-              <div className="w-12 h-12 rounded-xl bg-umi-ink/5 flex items-center justify-center mb-5">
-                <step.icon className="w-6 h-6 text-umi-ink" />
+              <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-5">
+                <step.icon className="w-6 h-6 text-umi-seafoam" />
               </div>
-              <h3 className="text-xl font-semibold text-umi-ink mb-3">
+              <h3 className="text-xl font-semibold text-white mb-3">
                 {step.title}
               </h3>
-              <p className="text-slate-600 leading-relaxed">
+              <p className="text-slate-400 leading-relaxed">
                 {step.description}
               </p>
-            </div>
+            </TiltCard>
           </MotionStaggerItem>
         ))}
       </MotionStagger>

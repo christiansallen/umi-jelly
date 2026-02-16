@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 interface SectionWrapperProps {
   children: ReactNode
-  bg?: 'white' | 'cloud' | 'ink'
+  bg?: 'white' | 'cloud' | 'ink' | 'deep'
   id?: string
   className?: string
 }
@@ -11,6 +11,7 @@ const bgClasses = {
   white: 'bg-white text-slate-900',
   cloud: 'bg-umi-cloud text-slate-900',
   ink: 'bg-umi-ink text-white',
+  deep: 'bg-[#0a1a2e] text-white',
 }
 
 export function SectionWrapper({

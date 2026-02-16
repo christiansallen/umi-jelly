@@ -31,12 +31,12 @@ const proofPoints = [
 
 export function WhySection() {
   return (
-    <SectionWrapper bg="white" id="why">
+    <SectionWrapper bg="ink" id="why">
       <MotionReveal className="text-center mb-14">
-        <h2 className="text-3xl md:text-4xl font-bold text-umi-ink">
+        <h2 className="text-3xl md:text-4xl font-bold text-white">
           Software Engineering, Not Vibe Coding
         </h2>
-        <p className="mt-4 text-slate-600 max-w-2xl mx-auto">
+        <p className="mt-4 text-slate-400 max-w-2xl mx-auto">
           There's a difference between something that works in a demo and
           something that works in production. We build the latter.
         </p>
@@ -46,14 +46,14 @@ export function WhySection() {
         {proofPoints.map((point) => (
           <MotionStaggerItem key={point.title}>
             <div className="flex gap-5">
-              <div className="w-11 h-11 shrink-0 rounded-lg bg-umi-seafoam/15 flex items-center justify-center">
+              <div className="w-11 h-11 shrink-0 rounded-lg bg-umi-seafoam/10 flex items-center justify-center">
                 <point.icon className="w-5 h-5 text-umi-seafoam" />
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-umi-ink mb-1">
+                <h3 className="text-lg font-semibold text-white mb-1">
                   {point.title}
                 </h3>
-                <p className="text-slate-600 leading-relaxed">
+                <p className="text-slate-400 leading-relaxed">
                   {point.description}
                 </p>
               </div>

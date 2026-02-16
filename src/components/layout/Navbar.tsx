@@ -17,10 +17,10 @@ export function Navbar() {
     <motion.nav
       className="fixed top-0 left-0 right-0 z-50 px-6 py-4"
       style={{
-        backgroundColor: useTransform(bgOpacity, (v) => `rgba(255, 255, 255, ${v})`),
+        backgroundColor: useTransform(bgOpacity, (v) => `rgba(14, 23, 38, ${v * 0.85})`),
         borderBottom: useTransform(
           borderOpacity,
-          (v) => `1px solid rgba(14, 23, 38, ${v})`
+          (v) => `1px solid rgba(85, 214, 194, ${v})`
         ),
         backdropFilter: useTransform(bgOpacity, (v) =>
           v > 0.1 ? 'blur(12px)' : 'none'
@@ -28,8 +28,8 @@ export function Navbar() {
       }}
     >
       <div className="max-w-6xl mx-auto flex items-center justify-between">
-        <a href="#" className="text-umi-ink">
-          <UmiJellyLockup size="sm" color="#0E1726" />
+        <a href="#" className="text-white">
+          <UmiJellyLockup size="sm" color="white" />
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -37,7 +37,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-slate-600 hover:text-umi-ink transition-colors"
+              className="text-sm text-slate-400 hover:text-white transition-colors"
             >
               {link.label}
             </a>
